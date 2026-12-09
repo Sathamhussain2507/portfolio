@@ -29,7 +29,7 @@ try {
     $mail->isSMTP();
     $mail->Host       = 'smtp.gmail.com';
     $mail->SMTPAuth   = true;
-    $mail->Username   = 'hsaathaam59a9@gmail.com';
+    $mail->Username   = 'hsatham599@gmail.com';
     $mail->Password   = getenv('GMAIL_APP_PASSWORD'); // 🔐 SAFE
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
     $mail->Port       = 587;
@@ -37,7 +37,7 @@ try {
     // Email settings
     $mail->CharSet = 'UTF-8';
     $mail->setFrom('hsatham599@gmail.com', 'Portfolio Contact');
-    $mail->addAddress('sathsamsshusssainm8@dgmail.com');
+    $mail->addAddress('sathamhussainm8@gmail.com');
     $mail->addReplyTo($email, $name);
 
     $mail->Subject = $subject;
